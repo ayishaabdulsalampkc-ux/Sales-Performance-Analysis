@@ -15,4 +15,6 @@ This project analyzes sales data using Excel and Python.
 
 ## Screenshot
 
-![Output](screenshots/output.png)
+### Python Analysis Output
+
+![Python Output](./output.png)
